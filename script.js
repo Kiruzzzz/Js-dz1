@@ -23,6 +23,10 @@ var X = prompt ('Введите число Х:');
 var Y = prompt ('Введите число Y:');
 var Z = prompt ('Введите число Z:');
 
-var res = ((X + Y + Z) / 3); 
+var X1 = parseInt(X);
+var Y1 = parseInt(Y);
+var Z1 = parseInt(Z);
+
+let res = (X1 + Y1 + Z1 / 3); 
 
 alert('Среднее арифметическая чисел равна: ' + res); 
